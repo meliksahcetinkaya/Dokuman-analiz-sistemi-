@@ -1,0 +1,13 @@
+Bu bir test dökümanıdır.
+
+Zorlu Holding bünyesinde çalışan personel için hazırlanmıştır.
+
+Döküman analiz sistemi test amaçlı kullanılmaktadır.
+
+İçerik:
+- Şirket bilgileri
+- Personel yönetimi
+- Finansal raporlar
+- Proje planları
+
+Bu döküman AI tarafından analiz edilecek ve özetlenecektir.
